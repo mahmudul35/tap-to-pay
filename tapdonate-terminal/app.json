@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "TapDonate Terminal",
+    "slug": "tapdonate-terminal",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2D5BFF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "eu.tapdonate.terminal",
+      "infoPlist": {
+        "NSBluetoothAlwaysUsageDescription": "This app uses Bluetooth to connect to Stripe card readers.",
+        "NSBluetoothPeripheralUsageDescription": "This app uses Bluetooth to connect to Stripe card readers.",
+        "NSLocationWhenInUseUsageDescription": "Location access is required to connect to nearby card readers."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2D5BFF"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "eu.tapdonate.terminal",
+      "permissions": [
+        "BLUETOOTH_CONNECT",
+        "BLUETOOTH_SCAN",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "@stripe/stripe-terminal-react-native",
+        {
+          "bluetoothBackgroundMode": true,
+          "locationWhenInUsePermission": "Location access is required to accept payments.",
+          "bluetoothPeripheralPermission": "Bluetooth access is required to connect to Stripe card readers.",
+          "bluetoothAlwaysUsagePermission": "This app uses Bluetooth to connect to supported card readers.",
+          "localNetworkUsagePermission": "This app uses the local network to connect to supported card readers."
+        }
+      ]
+    ]
+  }
+}
