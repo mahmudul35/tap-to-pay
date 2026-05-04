@@ -45,6 +45,11 @@
           "localNetworkUsagePermission": "This app uses the local network to connect to supported card readers."
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "4c9944e4-7b99-49ee-bce6-9f01ef45bf29"
+      }
+    }
   }
 }
